@@ -1,3 +1,4 @@
+# pci list
 ```
 00:00.0 Host bridge: Intel Corporation Celeron N3350/Pentium N4200/Atom E3900 Series Host Bridge (rev 0b)
 00:02.0 VGA compatible controller: Intel Corporation HD Graphics 500 (rev 0b)
@@ -15,6 +16,7 @@
 03:00.0 Ethernet controller: Realtek Semiconductor Co., Ltd. RTL8111/8168/8411 PCI Express Gigabit Ethernet Controller (rev 15)
 ```
 
+# try to load some TPM drivers and tpm2_selftest
 
 ```
 modprobe -a tpm_{atmel,infineon,nsc,tis,crb}
@@ -40,6 +42,8 @@ ERROR:tcti:src/tss2-tcti/tctildr.c:416:Tss2_TctiLdr_Initialize_Ex() Failed to in
 ERROR: Could not load tcti, got: "(null)"
 ```
 
+# mokutil
+indicates that that might be capable of holding a platform key
 
 ```
 root@CasaOS:/home/casaos# mokutil --sb-state
@@ -47,7 +51,7 @@ SecureBoot disabled
 Platform is in Setup Mode
 ```
 
-
+# Bios string early boot 
 ```
     0.000000] NX (Execute Disable) protection: active
 [    0.000000] efi: EFI v2.50 by American Megatrends
@@ -69,6 +73,7 @@ Platform is in Setup Mode
 [    0.002952] MTRR variable ranges enabled:
 ```
 
+# CPU family / stepping / flags
 ```
 processor	: 3
 vendor_id	: GenuineIntel
@@ -99,6 +104,8 @@ address sizes	: 39 bits physical, 48 bits virtual
 power management:
 ```
 
+# bootctl
+provides a little more insight, seems like it might actually be capable of this? 
 
 ```
  bootctl status
