@@ -101,4 +101,58 @@ power management:
 
 
 ```
+ bootctl status
+systemd-boot not installed in ESP.
+No default/fallback boot loader installed in ESP.
+System:
+     Firmware: n/a (n/a)
+  Secure Boot: disabled
+   Setup Mode: setup
+ Boot into FW: supported
+
+Current Boot Loader:
+      Product: n/a
+     Features: ✗ Boot counting
+               ✗ Menu timeout control
+               ✗ One-shot menu timeout control
+               ✗ Default entry control
+               ✗ One-shot entry control
+               ✗ Support for XBOOTLDR partition
+               ✗ Support for passing random seed to OS
+               ✗ Boot loader sets ESP partition information
+          ESP: n/a
+         File: └─n/a
+
+Random Seed:
+ Passed to OS: no
+ System Token: not set
+       Exists: no
+
+Available Boot Loaders on ESP:
+          ESP: /boot/efi (/dev/disk/by-partuuid/911bed23-e3f1-4ebc-a5be-7d875a5a2d5b)
+
+Boot Loaders Listed in EFI Variables:
+        Title: debian
+           ID: 0x0002
+       Status: active, boot-order
+    Partition: /dev/disk/by-partuuid/911bed23-e3f1-4ebc-a5be-7d875a5a2d5b
+         File: └─/EFI/DEBIAN/SHIMX64.EFI
+
+        Title: Windows Boot Manager
+           ID: 0x0000
+       Status: active, boot-order
+    Partition: /dev/disk/by-partuuid/81319a8b-4404-49dd-a18a-47e89ebf3703
+         File: └─/EFI/MICROSOFT/BOOT/BOOTMGFW.EFI
+
+        Title: debian
+           ID: 0x0006
+       Status: active, boot-order
+    Partition: /dev/disk/by-partuuid/911bed23-e3f1-4ebc-a5be-7d875a5a2d5b
+         File: └─/EFI/DEBIAN/GRUBX64.EFI
+
+Boot Loader Entries:
+        $BOOT: /boot/efi (/dev/disk/by-partuuid/911bed23-e3f1-4ebc-a5be-7d875a5a2d5b)
+
+0 entries, no entry could be determined as default.
+root@CasaOS:/home/casaos#
 ```
