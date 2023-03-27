@@ -98,3 +98,7 @@ cache_alignment	: 64
 address sizes	: 39 bits physical, 48 bits virtual
 power management:
 ```
+
+
+```
+```
