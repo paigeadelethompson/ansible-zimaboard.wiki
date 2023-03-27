@@ -166,3 +166,4 @@ root@CasaOS:/home/casaos#
 
 - https://wiki.debian.org/SecureBoot
 - https://zauner.nllk.net/post/0033-debian-preseed/
+- https://github.com/juju4/ansible-harden-ima/blob/main/tasks/linux-ima.yml
