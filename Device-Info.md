@@ -46,3 +46,25 @@ root@CasaOS:/home/casaos# mokutil --sb-state
 SecureBoot disabled
 Platform is in Setup Mode
 ```
+
+
+```
+    0.000000] NX (Execute Disable) protection: active
+[    0.000000] efi: EFI v2.50 by American Megatrends
+[    0.000000] efi: ACPI=0x79856000 ACPI 2.0=0x79856000 SMBIOS=0x79c14000 SMBIOS 3.0=0x79c13000 ESRT=0x764440d8 MOKvar=0x741ea000
+[    0.000000] secureboot: Secure boot disabled
+[    0.000000] SMBIOS 3.0.0 present.
+[    0.000000] DMI: Default string Default string/ZimaBoard 432, BIOS 5.12 07/25/2022
+[    0.000000] tsc: Detected 1094.400 MHz processor
+[    0.002875] e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+[    0.002886] e820: remove [mem 0x000a0000-0x000fffff] usable
+[    0.002920] last_pfn = 0x180000 max_arch_pfn = 0x400000000
+[    0.002930] MTRR default type: uncachable
+[    0.002933] MTRR fixed ranges enabled:
+[    0.002937]   00000-6FFFF write-back
+[    0.002940]   70000-7FFFF uncachable
+[    0.002943]   80000-9FFFF write-back
+[    0.002946]   A0000-BFFFF uncachable
+[    0.002950]   C0000-FFFFF write-protect
+[    0.002952] MTRR variable ranges enabled:
+```
