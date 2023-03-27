@@ -163,3 +163,5 @@ Boot Loader Entries:
 0 entries, no entry could be determined as default.
 root@CasaOS:/home/casaos#
 ```
+
+- https://wiki.debian.org/SecureBoot
