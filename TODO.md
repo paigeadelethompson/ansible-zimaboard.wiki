@@ -15,9 +15,6 @@
 - https://github.com/dzeromsk/kgdboe
 - this might be a bit more practical https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/kernel_administration_guide/kernel_crash_dump_guide
 
-- cockpit
-
-
 - Custom kernels 
 this is actually kind of a fun subject for me because building a kernel that is very specific towards a particular device or purpose is realistically more difficult than just [building everything](https://github.com/paigeadelethompson/complete-linux-kernel-compile). But there are a few things that come to mind immediately: 
 - Full preempt and periodic ticks (no dyn ticks) 
@@ -29,4 +26,3 @@ this is actually kind of a fun subject for me because building a kernel that is 
 - lockdown options for IMA https://github.com/torvalds/linux/blob/3d7cb6b04c3f3115719235cc6866b10326de34cd/security/lockdown/Kconfig
 - IIRC there are some options amongst these which speak to this https://stackoverflow.com/questions/30683519/is-free-zeroing-out-memory
 - system keyring
--
