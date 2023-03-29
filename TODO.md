@@ -40,3 +40,7 @@ https://github.com/torvalds/linux/blob/3d7cb6b04c3f3115719235cc6866b10326de34cd/
 - suricata-oinkmaster & nftables https://forums.linuxmint.com/viewtopic.php?t=288764
 
 - PAM oath https://wiki.archlinux.org/title/Pam_oath I feel like there ought to be something around that will use PETSCII to make QR codes or something for setting up TOTP 
+
+
+- https://github.com/torvalds/linux/blob/3d7cb6b04c3f3115719235cc6866b10326de34cd/kernel/bpf/Kconfig#L71 this mostly applies to BPF in the sense that BPF may impose restrictions using LSM, IIRC IMA policies can apply to BPF payloads and the restriction is just that you simply don't run a payload that isn't verifiable: 
+* related interesting read https://lore.kernel.org/bpf/4d6932e96d774227b42721d9f645ba51@huawei.com/T/
