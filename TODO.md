@@ -22,6 +22,7 @@
 this is actually kind of a fun subject for me because building a kernel that is very specific towards a particular device or purpose is realistically more difficult than just [building everything](https://github.com/paigeadelethompson/complete-linux-kernel-compile). But there are a few things that come to mind immediately: 
 - Full preempt and periodic ticks (no dyn ticks) 
 - 100, 250, and 1000hz tick periods
+- I/O schedulers
 - https://github.com/torvalds/linux/tree/3d7cb6b04c3f3115719235cc6866b10326de34cd/kernel/configs
 - hardened heap allocator, usercopy, fortify https://github.com/torvalds/linux/blob/3d7cb6b04c3f3115719235cc6866b10326de34cd/security/Kconfig#L135
 - executable / syscall proxying https://github.com/torvalds/linux/blob/3d7cb6b04c3f3115719235cc6866b10326de34cd/security/Kconfig#L166
