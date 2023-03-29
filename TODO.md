@@ -3,7 +3,7 @@
 - auditd 
 - Try to setup a platform key, if possible then IMA/EVM; maybe difficult with Docker but big if possible, 
 - https://firecracker-microvm.github.io might work better with IMA/EVM
-- I like the idea of turning all of these on, and setting up either kdump or kgdboe as a basis for a post mortem. There may not be much to glean from it if it's an incessant, but if things are working correctly then most of these probably never should become incessant. This could also become a rolling capacity problem if an attacker has knowledge of it's function and it's abused: 
+- I like the idea of turning all of these on, and setting up either kdump or kgdboe as a basis for a post mortem. There may not be much to glean from it if it's an incessant, but if things are working correctly then most of these probably never should become incessant. This could also become a rolling capacity problem if an attacker has knowledge of it's function and it's abused:
 - vm.panic_on_oom
 - kernel.max_rcu_stall_to_panic
 - kernel.panic
