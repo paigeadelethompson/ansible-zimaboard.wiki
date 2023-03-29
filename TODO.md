@@ -2,7 +2,8 @@
 - docker nftables src dst rules
 - a little documentation on the specifics of the firewall and network configuration (nftables / systemd-networkd)
 - auditd 
-- Try to setup a platform key, if possible then IMA/EVM 
+- Try to setup a platform key, if possible then IMA/EVM; maybe difficult with Docker but big if possible, 
+- https://firecracker-microvm.github.io  might be a solution to that
 - kernel.softlockup_panic
 - vm.panic_on_oom
 - kernel.max_rcu_stall_to_panic
