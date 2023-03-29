@@ -12,4 +12,14 @@
 - kernel.panic_on_warn
 - kernel.panic_print
 - kgdbwait kgdbcon kgdboe=@192.168.248.76/,@192.168.242.24/00:11:22:33:44:55
+- https://github.com/dzeromsk/kgdboe
+- this might be a bit more practical https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/kernel_administration_guide/kernel_crash_dump_guide
+
 - cockpit
+
+
+- Custom kernels 
+this is actually kind of a fun subject for me because building a kernel that is very specific towards a particular device or purpose is realistically more difficult than just [building everything](https://github.com/paigeadelethompson/complete-linux-kernel-compile). But there are a few things that come to mind immediately: 
+- Full preempt and periodic ticks (no dyn ticks) 
+- 100, 250, and 1000hz tick periods
+
