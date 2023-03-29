@@ -46,3 +46,5 @@ https://github.com/torvalds/linux/blob/3d7cb6b04c3f3115719235cc6866b10326de34cd/
 * related interesting read https://lore.kernel.org/bpf/4d6932e96d774227b42721d9f645ba51@huawei.com/T/
 
 - More about DIGLIM https://fedoraproject.org/wiki/Changes/DIGLIM Seems like it was made to address constraint problems with [remote attestation](https://seclab.stanford.edu/pcl/cs259/projects/cs259_final_lavina_jayesh/CS259_report_lavina_jayesh.pdf) (latency / load problems) which from what I understand about it is a problem at a larger scale (where remote attestation is necessary)
+
+- I would like to know that IMA policies definitively can restrict things like https://ipset.netfilter.org/iptables-extensions.man.html from working at all because realistically it can't be appraised, and it shouldn't unless it can be
