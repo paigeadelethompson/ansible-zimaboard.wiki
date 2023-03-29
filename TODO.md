@@ -3,8 +3,7 @@
 - a little documentation on the specifics of the firewall and network configuration (nftables / systemd-networkd)
 - auditd 
 - Try to setup a platform key, if possible then IMA/EVM; maybe difficult with Docker but big if possible, 
-- https://firecracker-microvm.github.io  might be a solution to that
-- kernel.softlockup_panic
+- https://firecracker-microvm.github.io might work better with IMA/EVM
 - vm.panic_on_oom
 - kernel.max_rcu_stall_to_panic
 - kernel.panic
