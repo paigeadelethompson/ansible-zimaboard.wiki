@@ -1,0 +1,14 @@
+- 
+- docker nftables src dst rules
+- auditd 
+- Try to setup a platform key, if possible then IMA/EVM 
+- kernel.softlockup_panic
+- vm.panic_on_oom
+- kernel.max_rcu_stall_to_panic
+- kernel.panic
+- kernel.panic_on_oops
+- kernel.panic_on_rcu_stall
+- kernel.panic_on_warn
+- kernel.panic_print
+- kgdbwait kgdbcon kgdboe=@192.168.248.76/,@192.168.242.24/00:11:22:33:44:55
+-
