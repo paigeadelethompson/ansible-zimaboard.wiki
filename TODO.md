@@ -45,4 +45,4 @@ https://github.com/torvalds/linux/blob/3d7cb6b04c3f3115719235cc6866b10326de34cd/
 - https://github.com/torvalds/linux/blob/3d7cb6b04c3f3115719235cc6866b10326de34cd/kernel/bpf/Kconfig#L71 this mostly applies to BPF in the sense that BPF may impose restrictions using LSM, IIRC IMA policies can apply to BPF payloads and the restriction is just that you simply don't run a payload that isn't verifiable: 
 * related interesting read https://lore.kernel.org/bpf/4d6932e96d774227b42721d9f645ba51@huawei.com/T/
 
-- More about DIGLIM https://fedoraproject.org/wiki/Changes/DIGLIM
+- More about DIGLIM https://fedoraproject.org/wiki/Changes/DIGLIM Seems like it was made to address constraint problems with remote attestation (latency / load problems) 
