@@ -1,5 +1,6 @@
 - 
 - docker nftables src dst rules
+- a little documentation on the firewall and network configuration (nftables / systemd-networkd)
 - auditd 
 - Try to setup a platform key, if possible then IMA/EVM 
 - kernel.softlockup_panic
@@ -11,4 +12,4 @@
 - kernel.panic_on_warn
 - kernel.panic_print
 - kgdbwait kgdbcon kgdboe=@192.168.248.76/,@192.168.242.24/00:11:22:33:44:55
--
+- cockpit
