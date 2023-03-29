@@ -1,6 +1,6 @@
 - 
 - docker nftables src dst rules
-- a little documentation on the firewall and network configuration (nftables / systemd-networkd)
+- a little documentation on the specifics of the firewall and network configuration (nftables / systemd-networkd)
 - auditd 
 - Try to setup a platform key, if possible then IMA/EVM 
 - kernel.softlockup_panic
