@@ -30,4 +30,6 @@ this is actually kind of a fun subject for me because building a kernel that is 
 
 - Add a general purpose  XFRM systemd-networkd config; https://ibug.io/blog/2021/10/linux-ipsec-with-ip-xfrm/ invent one or two 
 
--suricata-oinkmaster & nftables https://forums.linuxmint.com/viewtopic.php?t=288764
+- suricata-oinkmaster & nftables https://forums.linuxmint.com/viewtopic.php?t=288764
+
+- PAM oath https://wiki.archlinux.org/title/Pam_oath I feel like there ought to be something around that will use PETSCII to make QR codes or something for setting up TOTP 
