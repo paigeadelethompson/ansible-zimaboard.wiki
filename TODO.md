@@ -1,9 +1,9 @@
-- 
 - docker nftables src dst rules
 - a little documentation on the specifics of the firewall and network configuration (nftables / systemd-networkd, notes on how to access the firewall log, the different sets, etc)
 - auditd 
 - Try to setup a platform key, if possible then IMA/EVM; maybe difficult with Docker but big if possible, 
 - https://firecracker-microvm.github.io might work better with IMA/EVM
+- I like the idea of turning all of these on, and setting up either kdump or kgdboe as a basis for a post mortem. There may not be much to glean from it if it's an incessant, but if things are working correctly then most of these probably never should become incessant 
 - vm.panic_on_oom
 - kernel.max_rcu_stall_to_panic
 - kernel.panic
