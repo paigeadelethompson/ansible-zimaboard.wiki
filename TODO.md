@@ -33,6 +33,8 @@ this is actually kind of a fun subject for me because building a kernel that is 
 
 - https://github.com/torvalds/linux/blob/3d7cb6b04c3f3115719235cc6866b10326de34cd/arch/x86/Kconfig#L2507
 
+https://github.com/torvalds/linux/blob/3d7cb6b04c3f3115719235cc6866b10326de34cd/arch/x86/Kconfig#L1181
+
 - Add a general purpose  XFRM systemd-networkd config; https://ibug.io/blog/2021/10/linux-ipsec-with-ip-xfrm/ invent one or two 
 
 - suricata-oinkmaster & nftables https://forums.linuxmint.com/viewtopic.php?t=288764
