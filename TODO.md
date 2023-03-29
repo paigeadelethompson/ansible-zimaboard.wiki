@@ -1,6 +1,6 @@
 - 
 - docker nftables src dst rules
-- a little documentation on the specifics of the firewall and network configuration (nftables / systemd-networkd)
+- a little documentation on the specifics of the firewall and network configuration (nftables / systemd-networkd, notes on how to access the firewall log, the different sets, etc)
 - auditd 
 - Try to setup a platform key, if possible then IMA/EVM; maybe difficult with Docker but big if possible, 
 - https://firecracker-microvm.github.io might work better with IMA/EVM
@@ -26,3 +26,6 @@ this is actually kind of a fun subject for me because building a kernel that is 
 - lockdown options for IMA https://github.com/torvalds/linux/blob/3d7cb6b04c3f3115719235cc6866b10326de34cd/security/lockdown/Kconfig
 - IIRC there are some options amongst these which speak to this https://stackoverflow.com/questions/30683519/is-free-zeroing-out-memory
 - system keyring
+
+
+- Add a general purpose  XFRM systemd-networkd config; https://ibug.io/blog/2021/10/linux-ipsec-with-ip-xfrm/ invent one or two 
